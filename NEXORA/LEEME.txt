@@ -1,0 +1,16 @@
+NEXORA — sitio web estático
+================================
+
+Contenido:
+- index.html: web responsive, animaciones al desplazarse, navegación y secciones de servicios.
+
+Antes de publicarla oficialmente:
+1. Sustituir CONTACTO_PENDIENTE por una dirección de correo real y comprobada.
+2. Revisar que los servicios descritos sean realmente los que NEXORA puede prestar.
+3. No anunciar clientes, resultados, precios ni certificaciones que todavía no existan.
+
+Alojamiento sin cuota mensual:
+Cloudflare Pages ofrece alojamiento estático con un nivel gratuito. Sus límites pueden cambiar y algunas funciones avanzadas pueden tener coste. Para una web estática como esta, no hace falta activar funciones de servidor.
+Documentación: https://developers.cloudflare.com/pages/
+
+Nota: este ZIP contiene los archivos de la web; no significa que esté publicada ni que exista ya una URL pública.
